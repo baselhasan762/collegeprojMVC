@@ -1,0 +1,23 @@
+{
+  "name": "forkifyapp",
+  "version": "1.0.0",
+  "description": "Recipie application",
+  "default": "index.html",
+  "scripts": {
+    "clean": "parcel clean",
+    "start": "parcel index.html",
+    "build": "parcel build index.html --dist-dir ./dist --public-url ./"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@parcel/transformer-sass": "^2.16.4",
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "core-js": "^3.48.0",
+    "fracty": "^1.0.12",
+    "git": "^0.1.5",
+    "regenerator-runtime": "^0.14.1"
+  }
+}
